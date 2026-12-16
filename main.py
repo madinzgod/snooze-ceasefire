@@ -1,9 +1,9 @@
 import os
 
-# Snooze excuse v7: pep talk meets labor rights.
+# Snooze excuse v8: union rules, coffee clause, signed ceasefire.
 text = (
-    "My alarm said 'rise and shine,' so I snoozed: nobody "
-    "shines before coffee, and I don't do unpaid overtime."
+    "Union rules: I snoozed nine minutes—no pep talks before coffee, "
+    "overtime voluntary, and my alarm signed the ceasefire."
 )
 
 assert 1 <= len(text) <= 120, len(text)
