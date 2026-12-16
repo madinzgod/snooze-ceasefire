@@ -1,9 +1,9 @@
 import os
 
-# Snooze excuse v10: hostage negotiation, ransom paid in snooze.
+# Snooze excuse v11: alarm union, strike threat, coffee clause.
 text = (
-    "I wasn't late; my alarm held me hostage. Ransom: nine minutes, "
-    "coffee first, and immunity from the wall."
+    "My alarm unionised and threatened a strike. Settlement: nine "
+    "minutes, coffee before questions, immunity from walls."
 )
 
 assert 1 <= len(text) <= 120, len(text)
