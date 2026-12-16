@@ -1,10 +1,9 @@
 import os
 
-# Snooze excuse: a negotiation, not a failure.
+# Snooze excuse v7: pep talk meets labor rights.
 text = (
-    "Snooze is therapy with my alarm: nine minutes where "
-    "dream-me, thriving, negotiates my release in a better "
-    "outfit."
+    "My alarm said 'rise and shine,' so I snoozed: nobody "
+    "shines before coffee, and I don't do unpaid overtime."
 )
 
 assert 1 <= len(text) <= 120, len(text)
