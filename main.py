@@ -2,9 +2,8 @@ import os
 
 # Snooze excuse: a negotiation, not a failure.
 text = (
-    "I hit snooze because dream-me was mid-presentation, "
-    "thriving, and better dressed. Nine minutes to steal his "
-    "confidence."
+    "Snooze is therapy with my alarm: nine minutes where "
+    "dream-me, thriving and better dressed, negotiates."
 )
 
 assert 1 <= len(text) <= 120, len(text)
